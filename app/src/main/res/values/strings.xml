@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WiFi Data Counter</string>
+    <string name="widget_name">WiFi Data Counter</string>
+    <string name="widget_description">Shows today\'s Wi-Fi usage and monthly remaining data.</string>
+    <string name="channel_name">Wi-Fi Live Monitor</string>
+    <string name="channel_description">Shows live Wi-Fi data usage and keeps the floating overlay running.</string>
+</resources>
